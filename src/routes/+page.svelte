@@ -10,17 +10,17 @@
 		}, 2500);
 	}
 
-	// Datos del Stack Tecnológico
+	// Datos del Stack Tecnológico (Sin duplicar Java ni Python, Spring Boot sin versión)
 	const techStack = [
 		{
 			category: 'Backend & Bases de Datos',
 			icon: '⚙️',
-			skills: ['Java', 'Spring Boot 3', 'REST APIs', 'PostgreSQL', 'DuckDB', 'Gradle']
+			skills: ['Spring Boot', 'REST APIs', 'PostgreSQL', 'DuckDB', 'Gradle']
 		},
 		{
 			category: 'Ciencia de Datos & Analytics',
 			icon: '📊',
-			skills: ['Python', 'Pandas', 'NumPy', 'DuckDB', 'Streamlit', 'Plotly', 'Matplotlib', 'Jupyter']
+			skills: ['Pandas', 'NumPy', 'DuckDB', 'Streamlit', 'Plotly', 'Matplotlib', 'Jupyter']
 		},
 		{
 			category: 'DevOps, CI/CD & Entornos',
@@ -50,8 +50,8 @@
 
 	<!-- Luces de ambiente: Ámbar a la izquierda y Verde fósforo a la derecha -->
 	<div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
-		<div class="absolute -top-32 -left-32 w-[650px] h-[450px] bg-[#f59e0b]/10 blur-[160px] rounded-full"></div>
-		<div class="absolute top-1/3 -right-32 w-[700px] h-[550px] bg-[#4ade80]/10 blur-[170px] rounded-full"></div>
+		<div class="absolute -top-32 -left-32 w-162.5 h-112.5 bg-[#f59e0b]/10 blur-[160px] rounded-full"></div>
+		<div class="absolute top-1/3 -right-32 w-175 h-137.5 bg-[#4ade80]/10 blur-[170px] rounded-full"></div>
 	</div>
 
 	<!-- CONTENEDOR AMPLIO -->
@@ -81,7 +81,7 @@
 					<img
 						src="/avatar.jpg"
 						alt="Marlon Duque"
-						class="w-44 h-44 sm:w-52 sm:h-52 md:w-62 md:h-62 rounded-2xl object-cover border-2 border-[#384a40] shadow-2xl group-hover:border-[#4ade80]/80 transition-all duration-300"
+						class="w-44 h-44 sm:w-52 sm:h-52 md:w-66 md:h-66 rounded-2xl object-cover border-2 border-[#384a40] shadow-2xl group-hover:border-[#4ade80]/80 transition-all duration-300"
 					/>
 					<div class="absolute -bottom-2 -right-2 bg-[#0d1210] border border-[#26332c] text-[11px] font-mono px-2.5 py-0.5 rounded text-[#4ade80] font-bold shadow-md">
 						READY.
@@ -186,7 +186,7 @@
 							</div>
 							<div>
 								<span class="text-[#a8b8af] font-bold block mb-1">ESTADO ACADÉMICO</span>
-								<span class="text-[#f0f4f1] font-semibold text-sm">9.° Semestre</span>
+								<span class="text-[#f0f4f1] font-semibold text-sm">9.° Semestre // Prácticas</span>
 							</div>
 							<div>
 								<span class="text-[#a8b8af] font-bold block mb-1">SISTEMAS OPERATIVOS</span>
@@ -250,19 +250,17 @@
 								FULLSTACK / BACKEND
 							</span>
 						</div>
-						<!-- Subtítulo nítido -->
 						<p class="text-xs sm:text-sm font-mono text-[#cbd5ce] font-semibold mt-2">
 							Sistema PMS Hotelero & Plataforma de Reservas
 						</p>
 						<p class="text-[#d1dbd5] text-sm mt-4 leading-relaxed">
-							Diseñado bajo una arquitectura de <strong class="text-[#f0f4f1]">Monolito Modular</strong> con Spring Boot 3 y PostgreSQL. Implementa separación de dominios comerciales, motor de reglas financieras, control de acceso basado en roles (RBAC) y empaquetado multi-contenedor con Docker Compose.
+							Diseñado bajo una arquitectura de <strong class="text-[#f0f4f1]">Monolito Modular</strong> con Spring Boot y PostgreSQL. Implementa separación de dominios comerciales, motor de reglas financieras, control de acceso basado en roles (RBAC) y empaquetado multi-contenedor con Docker Compose.
 						</p>
 					</div>
 
-					<!-- Badges de tecnologías claros y legibles -->
 					<div class="mt-8 pt-6 border-t border-[#26332c]">
 						<div class="flex flex-wrap gap-2 mb-6">
-							{#each ['Java', 'Spring Boot 3', 'PostgreSQL', 'Svelte 5', 'Docker Compose', 'Gradle'] as tech}
+							{#each ['Java', 'Spring Boot', 'PostgreSQL', 'Svelte 5', 'Docker Compose', 'Gradle'] as tech}
 								<span class="text-xs font-mono px-2.5 py-1 rounded bg-[#111714] text-[#d6ded9] border border-[#384a40] font-medium">
 									{tech}
 								</span>
@@ -288,7 +286,6 @@
 								LIVE DEMO CLOUD
 							</span>
 						</div>
-						<!-- Subtítulo nítido -->
 						<p class="text-xs sm:text-sm font-mono text-[#cbd5ce] font-semibold mt-2">
 							Solucionador Algorítmico Interactivo de Optimización
 						</p>
@@ -297,7 +294,6 @@
 						</p>
 					</div>
 
-					<!-- Badges de tecnologías claros y legibles -->
 					<div class="mt-8 pt-6 border-t border-[#26332c]">
 						<div class="flex flex-wrap gap-2 mb-6">
 							{#each ['Python', 'Streamlit', 'NumPy', 'Pandas', 'Plotly'] as tech}
@@ -337,7 +333,6 @@
 								DATA & ANALYTICS
 							</span>
 						</div>
-						<!-- Subtítulo nítido -->
 						<p class="text-xs sm:text-sm font-mono text-[#cbd5ce] font-semibold mt-2">
 							Pipelines de Análisis Exploratorio (EDA) y Procesamiento
 						</p>
@@ -346,7 +341,6 @@
 						</p>
 					</div>
 
-					<!-- Badges de tecnologías claros y legibles -->
 					<div class="mt-8 pt-6 border-t border-[#26332c]">
 						<div class="flex flex-wrap gap-2 mb-6">
 							{#each ['Python', 'DuckDB', 'Pandas', 'NumPy', 'Jupyter', 'Plotly'] as tech}
@@ -375,7 +369,6 @@
 								BACKEND CORE & POO
 							</span>
 						</div>
-						<!-- Subtítulo nítido -->
 						<p class="text-xs sm:text-sm font-mono text-[#cbd5ce] font-semibold mt-2">
 							Colección de Soluciones y Arquitectura Java
 						</p>
@@ -384,7 +377,6 @@
 						</p>
 					</div>
 
-					<!-- Badges de tecnologías claros y legibles -->
 					<div class="mt-8 pt-6 border-t border-[#26332c]">
 						<div class="flex flex-wrap gap-2 mb-6">
 							{#each ['Java', 'POO', 'SOLID', 'Estructuras de Datos', 'Gradle', 'Clean Code'] as tech}

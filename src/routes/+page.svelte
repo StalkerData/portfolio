@@ -50,8 +50,8 @@
 
 	<!-- Luces de ambiente -->
 	<div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
-		<div class="absolute -top-32 -left-32 w-[650px] h-[450px] bg-[#f59e0b]/10 blur-[160px] rounded-full"></div>
-		<div class="absolute top-1/3 -right-32 w-[700px] h-[550px] bg-[#4ade80]/10 blur-[170px] rounded-full"></div>
+		<div class="absolute -top-32 -left-32 w-162.5 h-112.5 bg-[#f59e0b]/10 blur-[160px] rounded-full"></div>
+		<div class="absolute top-1/3 -right-32 w-175 h-137.5 bg-[#4ade80]/10 blur-[170px] rounded-full"></div>
 	</div>
 
 	<!-- CONTENEDOR AMPLIO -->
@@ -81,7 +81,7 @@
 					<img
 						src="/avatar.jpg"
 						alt="Marlon Duque"
-						class="w-44 h-44 sm:w-52 sm:h-52 md:w-56 md:h-56 rounded-2xl object-cover border-2 border-[#384a40] shadow-2xl group-hover:border-[#4ade80]/80 transition-all duration-300"
+						class="w-44 h-44 sm:w-52 sm:h-52 md:w-64 md:h-64 rounded-2xl object-cover border-2 border-[#384a40] shadow-2xl group-hover:border-[#4ade80]/80 transition-all duration-300"
 					/>
 					<div class="absolute -bottom-2 -right-2 bg-[#0d1210] border border-[#26332c] text-[11px] font-mono px-2.5 py-0.5 rounded text-[#4ade80] font-bold shadow-md">
 						READY.
